@@ -1,0 +1,49 @@
+project:
+  name: cxm-app
+  path: C:\Users\thays\code\cxm-app
+  github_org: thaysalmeida-bot
+  git_provider: github
+  created_at: "2026-03-08"
+
+environment:
+  os: Windows 11 x86_64
+  shell: bash (Git Bash)
+
+tools:
+  git:
+    status: installed
+    version: "2.53.0"
+  gh:
+    status: installed_pending_auth
+    version: "2.87.3"
+  node:
+    status: installed
+    version: "24.14.0"
+  npm:
+    status: installed
+    version: "11.9.0"
+  supabase:
+    status: installed
+    version: "2.75.0"
+    installer: scoop
+  docker:
+    status: installed_pending_restart
+    notes: Requires Windows restart
+  coderabbit:
+    status: pending_wsl
+    notes: WSL not installed - install after restart
+
+bootstrap_status:
+  git_init: complete
+  gh_auth: pending
+  repo_created: pending
+  first_push: pending
+  wsl: pending
+  coderabbit: pending
+
+next_steps:
+  1: "Run: gh auth login (opens browser)"
+  2: "Run: gh repo create cxm-app --public --source=. --push"
+  3: "Restart Windows (for Docker)"
+  4: "After restart: wsl --install"
+  5: "After WSL: curl -fsSL https://coderabbit.ai/install.sh | bash"
